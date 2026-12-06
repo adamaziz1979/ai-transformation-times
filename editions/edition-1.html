@@ -106,15 +106,23 @@ article{border-top:1px solid var(--rule);padding-top:16px}
 .side:hover{background:var(--paper-2)}
 .side-prev{left:max(14px,calc(50vw - 540px - 76px))}
 .side-next{right:max(14px,calc(50vw - 540px - 76px))}
-main{overflow-x:clip;perspective:1800px}
-.page.out-next{transform-origin:left center;animation:outNext .26s ease-in forwards}
-.page.out-prev{transform-origin:right center;animation:outPrev .26s ease-in forwards}
-.page.in-next{transform-origin:right center;animation:inNext .42s cubic-bezier(.2,.7,.25,1)}
-.page.in-prev{transform-origin:left center;animation:inPrev .42s cubic-bezier(.2,.7,.25,1)}
-@keyframes outNext{to{transform:rotateY(-70deg);opacity:0}}
-@keyframes outPrev{to{transform:rotateY(70deg);opacity:0}}
-@keyframes inNext{from{transform:rotateY(60deg);opacity:0}to{transform:none;opacity:1}}
-@keyframes inPrev{from{transform:rotateY(-60deg);opacity:0}to{transform:none;opacity:1}}
+main{position:relative;overflow-x:clip;perspective:2200px;touch-action:pan-y}
+main.turning{user-select:none;-webkit-user-select:none}
+.page.under{position:relative}
+.page.under::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;
+ background:linear-gradient(to right,rgba(0,0,0,0) calc(var(--edge,0px) - 2px),rgba(0,0,0,calc(var(--cast,0)*.28)) var(--edge,0px),rgba(0,0,0,0) calc(var(--edge,0px) + 90px))}
+.page.leaf{position:absolute;top:0;left:0;right:0;z-index:3;background:var(--paper);transform-origin:left center;will-change:transform;
+ box-shadow:0 0 calc(var(--shade,0)*30px) rgba(0,0,0,calc(var(--shade,0)*.25))}
+.page.leaf::after{content:"";position:absolute;inset:0;pointer-events:none;
+ background:linear-gradient(to left,rgba(0,0,0,calc(var(--shade,0)*.22)),rgba(0,0,0,0) 45%,rgba(255,255,255,calc(var(--shade,0)*.12)) 75%,rgba(0,0,0,0))}
+.page.leaf.back{background:var(--paper-2)}
+.page.leaf.back>*{visibility:hidden}
+.page.leaf.back::after{background:linear-gradient(to right,rgba(0,0,0,calc(var(--shade,0)*.2)),rgba(0,0,0,0) 50%)}
+.side .tip{position:absolute;top:50%;transform:translateY(-50%);white-space:nowrap;font:14px/1.2 Arial,Helvetica,sans-serif;background:var(--ink);color:var(--paper);padding:7px 10px;opacity:0;pointer-events:none;transition:opacity .15s}
+.side-prev .tip{left:calc(100% + 8px)}
+.side-next .tip{right:calc(100% + 8px)}
+.side:focus-visible .tip{opacity:1}
+@media (hover:hover){.side:hover .tip{opacity:1}}
 @media (min-width:768px) and (max-width:1259px){.sheet{padding-left:84px;padding-right:84px}}
 .pager .count{color:var(--ink-2)}
 footer{font-size:13px;color:var(--ink-2);text-align:center;margin-top:24px}
@@ -138,7 +146,7 @@ footer{font-size:13px;color:var(--ink-2);text-align:center;margin-top:24px}
  .printkey{display:block}
  .weak{background:none}
 }
-@media (prefers-reduced-motion:reduce){.page.out-next,.page.out-prev,.page.in-next,.page.in-prev{animation:none}}
+
 </style>
 </head>
 <body>
@@ -193,9 +201,9 @@ footer{font-size:13px;color:var(--ink-2);text-align:center;margin-top:24px}
 </section>
 </main>
 <nav class="pager" aria-label="Pages">
- <button type="button" id="prev" class="side side-prev" aria-label="Previous page"><span aria-hidden="true">&lsaquo;</span></button>
+ <button type="button" id="prev" class="side side-prev" aria-label="Previous page"><span aria-hidden="true">&lsaquo;</span><span class="tip" aria-hidden="true"></span></button>
  <span class="count" id="count" aria-live="polite"></span>
- <button type="button" id="next" class="side side-next" aria-label="Next page"><span aria-hidden="true">&rsaquo;</span></button>
+ <button type="button" id="next" class="side side-next" aria-label="Next page"><span aria-hidden="true">&rsaquo;</span><span class="tip" aria-hidden="true"></span></button>
 </nav>
 <footer>Built by Ernie from Adam Aziz's course notes, with feature articles drawn from the cited sources. Course content summarised for study, not official Microsoft or Coursera material.</footer>
 </div>
@@ -208,37 +216,67 @@ var saved=null;try{saved=localStorage.getItem('ernie-theme')}catch(e){}
 setTheme(saved||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));
 tb.onclick=function(){var t=root.getAttribute('data-theme')==='dark'?'light':'dark';setTheme(t);try{localStorage.setItem('ernie-theme',t)}catch(e){}};
 
-var pages=[].slice.call(document.querySelectorAll('.page')),cur=0;
-var motion=!matchMedia('(prefers-reduced-motion: reduce)').matches,busy=null;
-function clearTurn(p){p.classList.remove('out-next','out-prev','in-next','in-prev');}
-function show(i,push,focus){var to=Math.max(0,Math.min(pages.length-1,i)),from=cur,old=pages[from];
- if(busy){clearTimeout(busy);busy=null;pages.forEach(clearTurn);}
- if(!motion||to===from||!old.classList.contains('on')){return apply(to,push,focus,0);}
- var dir=to>from?'next':'prev';old.classList.add('out-'+dir);
- busy=setTimeout(function(){busy=null;clearTurn(old);apply(to,push,focus,dir);},260);}
-function apply(i,push,focus,dir){cur=i;
- if(dir){var np=pages[cur];np.classList.add('in-'+dir);np.addEventListener('animationend',function f(){clearTurn(np);np.removeEventListener('animationend',f)});}
+var pages=[].slice.call(document.querySelectorAll('.page')),cur=0,main=document.getElementById('main');
+var motion=!matchMedia('(prefers-reduced-motion: reduce)').matches,flip=null,raf=null;
+var prevB=document.getElementById('prev'),nextB=document.getElementById('next');
+function label(i){return 'Go to page '+(i+1)+': '+pages[i].getAttribute('data-label');}
+function setPage(i,push,focus){cur=i;
  pages.forEach(function(p,j){p.classList.toggle('on',j===cur)});
  document.getElementById('count').textContent='Page '+(cur+1)+' of '+pages.length;
  document.getElementById('pagelabel').textContent=pages[cur].getAttribute('data-label');
- document.getElementById('prev').disabled=false;document.getElementById('next').disabled=false;
- document.getElementById('prev').style.visibility=cur===0?'hidden':'visible';
- document.getElementById('next').style.visibility=cur===pages.length-1?'hidden':'visible';
+ prevB.style.visibility=cur===0?'hidden':'visible';nextB.style.visibility=cur===pages.length-1?'hidden':'visible';
+ if(cur>0){prevB.setAttribute('aria-label',label(cur-1));prevB.querySelector('.tip').textContent=label(cur-1);}
+ if(cur<pages.length-1){nextB.setAttribute('aria-label',label(cur+1));nextB.querySelector('.tip').textContent=label(cur+1);}
  if(push!==false&&location.hash!=='#'+pages[cur].id)history.replaceState(null,'','#'+pages[cur].id);
- if(focus){window.scrollTo(0,0);var h=pages[cur].querySelector('h2')||pages[cur];if(h!==pages[cur])h.setAttribute('tabindex','-1');h.focus({preventScroll:true});}}
+ if(focus){var h=pages[cur].querySelector('h2')||pages[cur];if(h!==pages[cur])h.setAttribute('tabindex','-1');h.focus({preventScroll:true});}}
+function mainTop(){return main.getBoundingClientRect().top+window.scrollY;}
+function begin(to){if(flip)end(flip,true,false,true);
+ var dir=to>cur?'next':'prev',oldP=pages[cur],newP=pages[to],leaf=dir==='next'?oldP:newP,under=dir==='next'?newP:oldP;
+ main.style.perspectiveOrigin='50% '+Math.max(0,window.scrollY+innerHeight/2-mainTop())+'px';
+ main.classList.add('turning');under.classList.add('on','under');leaf.classList.add('on','leaf');
+ var f={leaf:leaf,under:under,dir:dir,to:to,from:cur,p:0,w:main.clientWidth};turnTo(f,0);flip=f;return f;}
+function turnTo(f,p){f.p=p;var a=f.dir==='next'?-180*p:-180*(1-p),r=Math.abs(a)/180,k=Math.sin(r*Math.PI);
+ f.leaf.style.transform='rotateY('+a.toFixed(2)+'deg)';f.leaf.classList.toggle('back',Math.abs(a)>90);
+ f.leaf.style.setProperty('--shade',(0.15+0.85*k).toFixed(3));
+ var edge=f.w*Math.max(0,Math.cos(r*Math.PI/1));
+ f.under.style.setProperty('--edge',Math.round(Math.abs(a)<90?edge:0)+'px');f.under.style.setProperty('--cast',(k*0.9).toFixed(3));}
+function end(f,ok,focus,quick){if(raf){cancelAnimationFrame(raf);raf=null;}
+ [f.leaf,f.under].forEach(function(p){p.classList.remove('leaf','under','back');p.style.transform='';p.style.removeProperty('--shade');p.style.removeProperty('--edge');p.style.removeProperty('--cast');});
+ main.classList.remove('turning');main.style.perspectiveOrigin='';flip=null;
+ setPage(ok?f.to:f.from,ok,focus&&!quick);
+ if(ok&&!quick&&window.scrollY>mainTop()-20)window.scrollTo(0,Math.max(0,mainTop()-20));}
+function tween(f,to,ms,done){var from=f.p,t0=null;
+ function step(t){if(t0===null)t0=t;var x=Math.min(1,(t-t0)/ms),e=x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;turnTo(f,from+(to-from)*e);
+  if(x<1)raf=requestAnimationFrame(step);else{raf=null;done();}}
+ raf=requestAnimationFrame(step);}
+function show(i,push,focus){var to=Math.max(0,Math.min(pages.length-1,i));
+ if(to===cur||!motion||!pages[cur].classList.contains('on')){if(flip)end(flip,true,false,true);return setPage(to,push,focus);}
+ if(focus&&window.scrollY>mainTop()-20)window.scrollTo(0,Math.max(0,mainTop()-20));
+ var f=begin(to);tween(f,1,Math.round(820*(1-f.p))||1,function(){end(f,true,focus)});}
 function byId(id){for(var i=0;i<pages.length;i++)if(pages[i].id===id)return i;return 0;}
-document.getElementById('prev').onclick=function(){show(cur-1,true,true)};
-document.getElementById('next').onclick=function(){show(cur+1,true,true)};
-[].forEach.call(document.querySelectorAll('[data-goto]'),function(b){b.onclick=function(){show(byId(b.getAttribute('data-goto')),true,true);var t=b.getAttribute('data-art');if(t){var a=document.getElementById(t);if(a){var h=a.querySelector('h3');h.setAttribute('tabindex','-1');a.scrollIntoView();h.focus({preventScroll:true});}}}});
-window.addEventListener('hashchange',function(){show(byId(location.hash.slice(1)),false,true)});
+prevB.onclick=function(){show(cur-1,true,true)};
+nextB.onclick=function(){show(cur+1,true,true)};
+[].forEach.call(document.querySelectorAll('[data-goto]'),function(b){b.onclick=function(){var t=b.getAttribute('data-art');show(byId(b.getAttribute('data-goto')),true,!t);
+ if(t){var go=function(){var a=document.getElementById(t);if(a){var h=a.querySelector('h3');h.setAttribute('tabindex','-1');a.scrollIntoView();h.focus({preventScroll:true});}};if(flip){var w=setInterval(function(){if(!flip){clearInterval(w);go();}},50);}else go();}}});
+window.addEventListener('hashchange',function(){var i=byId(location.hash.slice(1));if(i!==cur)show(i,false,true)});
 document.addEventListener('keydown',function(ev){
  if(ev.target.tagName==='INPUT'||ev.target.tagName==='TEXTAREA'||ev.altKey||ev.ctrlKey||ev.metaKey)return;
  if(ev.key==='ArrowRight'){show(cur+1,true,true);}else if(ev.key==='ArrowLeft'){show(cur-1,true,true);}
  else if(pages[cur].id==='quiz'){quizKey(ev);}});
-var sx=null,sy=null;
-document.addEventListener('touchstart',function(ev){sx=ev.touches[0].clientX;sy=ev.touches[0].clientY},{passive:true});
-document.addEventListener('touchend',function(ev){if(sx===null)return;var dx=ev.changedTouches[0].clientX-sx,dy=ev.changedTouches[0].clientY-sy;
- if(Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)*1.5){show(cur+(dx<0?1:-1),true,true);}sx=null;},{passive:true});
+var drag=null,dragged=false;
+main.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse'||flip)return;drag={x:e.clientX,y:e.clientY,id:e.pointerId,f:null,lx:e.clientX,lt:performance.now(),v:0};dragged=false;});
+main.addEventListener('pointermove',function(e){if(!drag||e.pointerId!==drag.id)return;var dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+ if(!drag.f){if(Math.abs(dy)>14&&Math.abs(dy)>Math.abs(dx)){drag=null;return;}
+  if(Math.abs(dx)<14||Math.abs(dx)<Math.abs(dy)*1.3)return;
+  var to=cur+(dx<0?1:-1);if(to<0||to>=pages.length||!motion){drag=null;return;}
+  drag.f=begin(to);dragged=true;try{main.setPointerCapture(e.pointerId)}catch(_){}}
+ var now=performance.now(),p=(drag.f.dir==='next'?-dx:dx)/(drag.f.w*0.85);turnTo(drag.f,Math.max(0,Math.min(1,p)));
+ drag.v=(e.clientX-drag.lx)/Math.max(1,now-drag.lt);drag.lx=e.clientX;drag.lt=now;});
+function release(e){if(!drag||e.pointerId!==drag.id)return;var d=drag;drag=null;if(!d.f)return;
+ var fling=(d.f.dir==='next'?-d.v:d.v)>0.45,ok=d.f.p>0.33||fling,f=d.f;
+ tween(f,ok?1:0,Math.round(520*(ok?1-f.p:f.p))+80,function(){end(f,ok,false)});}
+main.addEventListener('pointerup',release);main.addEventListener('pointercancel',release);
+main.addEventListener('click',function(e){if(dragged){e.preventDefault();e.stopPropagation();dragged=false;}},true);
 show(location.hash?byId(location.hash.slice(1)):0,false);
 
 var Q=JSON.parse(document.getElementById('quiz-data').textContent),qs=Q.questions,KEY='ernie-quiz-'+Q.date+'-'+Q.edition;
