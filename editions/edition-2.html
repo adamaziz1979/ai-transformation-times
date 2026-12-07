@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<script>document.documentElement.classList.add("js")</script>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The AI Transformation Times, Monday 7 December 2026</title>
+<meta name="description" content="Sequencing is the silent architect of your AI transformation">
+<style>
+:root{--paper:#f6f1e6;--paper-2:#efe8d8;--ink:#1b1b1b;--ink-2:#4a4640;--rule:#b9b1a1;--accent:#7a1f1f;--right:#24613a;--right-bg:#e3efe2;--wrong:#8f2a1f;--wrong-bg:#f6e1dc;--focus:#1d4ed8;color-scheme:light}
+html[data-theme="dark"]{--paper:#17150f;--paper-2:#221f17;--ink:#ece6d8;--ink-2:#b9b1a1;--rule:#4a4538;--accent:#e08a7a;--right:#8fd19e;--right-bg:#1d2e22;--wrong:#f0a597;--wrong-bg:#3a1f1b;--focus:#93b4ff;color-scheme:dark}
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]){--paper:#17150f;--paper-2:#221f17;--ink:#ece6d8;--ink-2:#b9b1a1;--rule:#4a4538;--accent:#e08a7a;--right:#8fd19e;--right-bg:#1d2e22;--wrong:#f0a597;--wrong-bg:#3a1f1b;--focus:#93b4ff;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Times New Roman",serif;font-size:18px;line-height:1.6;-webkit-text-size-adjust:100%}
+.sheet{max-width:1080px;margin:0 auto;padding:28px max(32px,env(safe-area-inset-right)) max(40px,env(safe-area-inset-bottom)) max(32px,env(safe-area-inset-left))}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--paper);padding:8px;z-index:9}
+.masthead{text-align:center;border-bottom:4px double var(--ink);padding-bottom:12px}
+.mast-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--ink-2);border-bottom:1px solid var(--rule);padding-bottom:6px}
+h1.mast-title{font-size:clamp(30px,6vw,60px);line-height:1.1;margin:12px 0 6px;font-weight:400;letter-spacing:.5px}
+.mast-sub{font-size:14px;color:var(--ink-2);display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+.progress{max-width:420px;margin:10px auto 0;height:6px;background:var(--paper-2);border:1px solid var(--rule)}
+.progress span{display:block;height:100%;background:var(--ink)}
+.tools{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:14px 0 0;font-size:14px;flex-wrap:wrap}
+button{font:inherit;font-size:15px;color:var(--ink);background:transparent;border:1px solid var(--ink);padding:8px 14px;min-height:44px;cursor:pointer;border-radius:0}
+button:hover{background:var(--paper-2)}
+.page{padding-top:30px}
+.js .page{display:none}
+.page:focus{outline:none}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.page.on{display:block}
+.kicker{font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);margin:0 0 6px;font-family:Arial,Helvetica,sans-serif}
+h2.lead{font-size:clamp(28px,4.6vw,46px);line-height:1.15;font-weight:400;margin:0 0 12px}
+.standfirst{font-size:21px;color:var(--ink-2);font-style:italic;margin:0 0 28px;max-width:820px}
+.front{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:44px}
+.cols{column-count:2;column-gap:32px;column-rule:1px solid var(--rule)}
+.cols p{margin:0 0 14px}
+.cols p:first-child::first-letter{float:left;font-size:58px;line-height:.9;padding:4px 8px 0 0}
+aside.brief{border-left:1px solid var(--rule);padding-left:28px}
+h2.box{font-size:16px;letter-spacing:1.5px;text-transform:uppercase;font-weight:400;border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);padding:6px 0;margin:0 0 14px;font-family:Arial,Helvetica,sans-serif}
+dl.terms{margin:0}dl.terms dt{font-weight:700;margin-top:12px}dl.terms dd{margin:2px 0 0;color:var(--ink-2);font-size:16px}
+.remember{counter-reset:r;list-style:none;padding:0;margin:0 0 28px}
+.remember li{counter-increment:r;position:relative;padding:0 0 12px 40px;margin-bottom:12px;border-bottom:1px solid var(--rule)}
+.remember li::before{content:counter(r);position:absolute;left:0;top:-4px;font-size:30px;color:var(--accent)}
+blockquote.pull{margin:36px 0 0;padding:18px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);font-size:25px;font-style:italic;text-align:center;line-height:1.4}
+blockquote.pull cite{display:block;font-size:14px;font-style:normal;color:var(--ink-2);margin-top:8px}
+.quizlink{margin-top:28px;border:1px solid var(--ink);padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.dayrule{font-family:Arial,Helvetica,sans-serif;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;border-bottom:1px solid var(--ink);padding-bottom:4px;margin:8px 0 24px}
+.fhead{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.fhead .kicker{margin:0}
+.star{font-size:15px;padding:6px 12px;white-space:nowrap}
+.star span{font-size:20px;line-height:1;color:var(--accent)}
+.star[aria-pressed="true"]{background:var(--paper-2);border-color:var(--accent)}
+.saved li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.saved li a{flex:1 1 60%}
+.saved .meta{margin:0;font-size:14px}
+.unstar{font-size:14px;padding:4px 10px}
+.saved ul{columns:1}
+@media print{.star,.unstar,#savedtools,.saved{display:none!important}}
+.feature{border-top:3px solid var(--ink);padding-top:16px;margin-bottom:48px}
+.feature h3{font-size:clamp(24px,3.4vw,34px);font-weight:400;line-height:1.2;margin:0 0 8px}
+.standfirst.small{font-size:18px;margin:0 0 8px}
+sup a{text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-size:12px;padding:0 1px}
+.refs{border-top:1px solid var(--rule);margin-top:14px;padding-top:10px;font-size:15px}
+.refs h4{font-size:13px;letter-spacing:1.5px;text-transform:uppercase;font-weight:400;margin:0 0 6px;font-family:Arial,Helvetica,sans-serif}
+.refs ol{margin:0;padding-left:22px}.refs li{margin-bottom:4px}.refs a{display:inline-block;min-height:24px}
+.inside{margin-top:28px}.inside ul{list-style:none;margin:0;padding:0}
+.inside li{border-bottom:1px solid var(--rule)}
+button.linkish{border:0;padding:10px 0;width:100%;text-align:left;font-size:18px;background:none;min-height:44px}
+button.linkish:hover{background:none;color:var(--accent);text-decoration:underline}
+@media print{.refs a::after{content:" (" attr(href) ")";font-size:10pt;word-break:break-all}}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px}
+article.recap h3,article.fw h3{font-size:26px;font-weight:400;line-height:1.2;margin:0 0 10px}
+article.recap ul,article.fw ol{margin:0;padding-left:22px}
+article.recap li,article.fw li{margin-bottom:8px}
+article{border-top:1px solid var(--rule);padding-top:16px}
+.meta{font-size:14px;color:var(--ink-2);margin:0 0 10px}
+.weak{border:1px solid var(--ink);padding:18px 22px;margin-top:44px;background:var(--paper-2)}
+.weak ul{margin:0;padding-left:20px}
+.empty{color:var(--ink-2);font-style:italic}
+.qwrap{max-width:760px;margin:0 auto}
+.qcount{font-size:14px;color:var(--ink-2);margin:0 0 6px;font-family:Arial,Helvetica,sans-serif}
+.qtext{font-size:25px;line-height:1.35;margin:0 0 20px}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;display:flex;gap:14px;align-items:flex-start;width:100%;padding:12px 16px;font-size:17px;line-height:1.45}
+.opt .k{font-family:Arial,Helvetica,sans-serif;font-size:14px;border:1px solid var(--ink);min-width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center}
+.opt.right{background:var(--right-bg);border-color:var(--right);color:var(--ink)}
+.opt.wrong{background:var(--wrong-bg);border-color:var(--wrong)}
+.opt[disabled]{cursor:default}
+.feedback{margin:18px 0 0;padding:14px 16px;border-left:4px solid var(--ink);background:var(--paper-2);font-size:17px}
+.feedback.r{border-color:var(--right)}.feedback.w{border-color:var(--wrong)}
+.feedback b{font-family:Arial,Helvetica,sans-serif}
+.qnav{display:flex;justify-content:space-between;gap:12px;margin-top:20px;flex-wrap:wrap}
+.score{font-size:46px;text-align:center;margin:10px 0}
+.missed{margin:0 0 18px;padding-left:20px}
+.copied{font-size:14px;color:var(--right);margin-left:10px}
+.hint{font-size:14px;color:var(--ink-2);margin-top:14px}
+.back{margin-top:56px;border-top:3px solid var(--ink);padding-top:12px}
+.back ul{list-style:none;padding:0;margin:0;columns:2;column-gap:32px}
+.back li a{display:block;padding:10px 0}
+.back li{padding:0;border-bottom:1px solid var(--rule);break-inside:avoid}
+.printkey{display:none}
+.pager{display:flex;justify-content:center;align-items:center;margin-top:48px;padding-top:14px;border-top:4px double var(--ink);font-size:15px}
+.side{position:fixed;top:50%;transform:translateY(-50%);z-index:5;width:52px;height:72px;padding:0;display:flex;align-items:center;justify-content:center;background:var(--paper);border:1px solid var(--ink);font-size:40px;line-height:1;font-family:Georgia,serif}
+.side:hover{background:var(--paper-2)}
+.side-prev{left:max(14px,calc(50vw - 540px - 76px))}
+.side-next{right:max(14px,calc(50vw - 540px - 76px))}
+main{position:relative;overflow-x:clip;touch-action:pan-y}
+main.turning{user-select:none;-webkit-user-select:none}
+.curl{position:fixed;left:0;top:0;right:0;bottom:0;z-index:4;pointer-events:none;overflow:hidden}
+.cview,.flap{position:absolute;left:0;top:0;width:100%;height:100%;overflow:hidden;background:var(--paper)}
+.flap{transform-origin:0 0}
+.flapw{position:absolute;inset:0;filter:drop-shadow(0 3px 14px rgba(0,0,0,.30))}
+.snap{position:absolute;margin:0!important;max-width:none!important;box-sizing:border-box}
+.snap.ghost{opacity:.22}
+.band{position:absolute;pointer-events:none}
+.js .sheet.inside .masthead{display:none}
+.side .tip{position:absolute;top:50%;transform:translateY(-50%);white-space:nowrap;font:14px/1.2 Arial,Helvetica,sans-serif;background:var(--ink);color:var(--paper);padding:7px 10px;opacity:0;pointer-events:none;transition:opacity .15s}
+.side-prev .tip{left:calc(100% + 8px)}
+.side-next .tip{right:calc(100% + 8px)}
+.side:focus-visible .tip{opacity:1}
+@media (hover:hover){.side:hover .tip{opacity:1}}
+@media (min-width:768px) and (max-width:1259px){.sheet{padding-left:84px;padding-right:84px}}
+.pager .count{color:var(--ink-2)}
+footer{font-size:13px;color:var(--ink-2);text-align:center;margin-top:24px}
+@media (max-width:767px){
+ .side{width:36px;height:64px;font-size:32px}
+ .side-prev{left:0;border-left:0}.side-next{right:0;border-right:0}
+ .sheet{padding:18px max(44px,env(safe-area-inset-right)) max(32px,env(safe-area-inset-bottom)) max(44px,env(safe-area-inset-left))}body{font-size:17px}
+ .front,.grid2{grid-template-columns:minmax(0,1fr);gap:32px}
+ .cols{column-count:1}
+ aside.brief{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:20px}
+ .back ul{columns:1}
+ .qtext{font-size:22px}
+}
+@media (max-height:540px) and (orientation:landscape){.masthead{padding-bottom:6px}.mast-title{font-size:30px;margin:4px 0}.progress{display:none}.page{padding-top:16px}}
+@media print{
+ html,html[data-theme="dark"]{--paper:#f6f1e6;--paper-2:#efe8d8;--ink:#1b1b1b;--ink-2:#4a4640;--rule:#b9b1a1;--accent:#7a1f1f;--right:#24613a;--right-bg:#e3efe2;--wrong:#8f2a1f;--wrong-bg:#f6e1dc;--focus:#1d4ed8;color-scheme:light}
+ body{background:#fff;color:#000;font-size:12pt}
+ .tools,.pager,.qnav,.quizlink button,#quizlive,.skip{display:none!important}
+ .page{display:block!important;break-before:page;padding-top:12pt}
+ .sheet.inside .masthead{display:block!important}
+ .page:first-of-type{break-before:auto}
+ .printkey{display:block}
+ .weak{background:none}
+}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the paper</a>
+<div class="sheet">
+<header class="masthead">
+ <div class="mast-top"><span>Monday 7 December 2026</span><span>Edition 2</span><span>Course 1 of 5, Module 3</span></div>
+ <h1 class="mast-title">The AI Transformation Times</h1>
+ <div class="mast-sub"><span>Microsoft AI Transformation Leader (AB-731)</span><span>16% of the certificate (estimated)</span></div>
+ <div class="progress" role="img" aria-label="16% of the certificate (estimated)"><span style="width:16%"></span></div>
+</header>
+<div class="tools">
+ <span id="pagelabel" aria-live="polite"></span>
+ <button type="button" id="theme" aria-label="Switch to dark theme">Dark</button>
+</div>
+<main id="main">
+<section class="page" tabindex="-1" id="front" data-label="Front page" aria-label="Front page">
+<p class="kicker">Course 1, Module 3</p>
+<h2 class="lead">Sequencing is the silent architect of your AI transformation</h2>
+<p class="standfirst">Get the order right and you build durable value. Get it wrong and you scale technical debt at the speed of your algorithms. Three guardrails and a five-step matrix turn sequencing into decisions you can defend.</p>
+<div class="front">
+ <div><div class="cols"><p>Without rules, organisations default to reactive deployment: chasing competitive hype, or funding the project with the most powerful internal sponsor. The course answers with three guardrails. Architecture First puts data and security controls before any tool. Absorption First sizes the portfolio to what your people can absorb. Outcome First ties each decision to the North Star vision and to whether you can reverse it.</p><p>The guardrails also name the usual failures: over-indexing on competitive pressure (the Lumina pattern), under-weighting data prerequisites, which builds Architecture Debt, and ignoring change management bandwidth. A table sets prerequisites by type. Infrastructure needs budget and ownership. Workflow automation needs stable processes. Decision augmentation needs unbiased data and human checks. Agentic AI needs containment, ethical review and clear accountability.</p><p>Then the matrix. Define and weight criteria, list every initiative including foundational work, score consistently, map dependencies, then translate each quadrant into a decision: Authorize, Invest in Prerequisites First, Pilot with Conditions, or Decline. Leaders set the weights, because weights are governance decisions. Calibrate scorers to counter anchor bias, and write down the rationale so there is an audit trail.</p><p>In the 12-initiative example, Security Architecture Overhaul has the highest impact (10) but only 5 on feasibility, so it is invest-first. Automated Client Invoicing (7 and 9) is authorised for Q1. The AI Proposal Generator waits on the Brand and Legal Guardrail Engine, because one project gates the other.</p></div><blockquote class="pull">“Sequencing is the silent architect of your AI transformation.”<cite>Course 1, Module 3</cite></blockquote>
+  <div class="inside"><h2 class="box">Inside today</h2><ul><li><button type="button" class="linkish" data-goto="features-1" data-art="article-1">Microsoft ranks AI use cases like the matrix does: value first, feasibility second</button></li><li><button type="button" class="linkish" data-goto="features-1" data-art="article-2">Reversibility decides which AI agents earn funding, says Microsoft</button></li><li><button type="button" class="linkish" data-goto="features-2" data-art="article-3">Architecture First: why legacy data cannot power autonomous AI</button></li><li><button type="button" class="linkish" data-goto="features-2" data-art="article-4">Absorption First meets &quot;scale fast&quot;: two views on the pace of AI</button></li></ul></div>
+  <div class="quizlink"><span><b>Today's quiz:</b> 5 questions, about 3 minutes.</span>
+  <button type="button" data-goto="quiz">Take the quiz &rarr;</button></div></div>
+ <aside class="brief" aria-label="In brief">
+  <h2 class="box">In brief</h2><dl class="terms"><dt>Architecture First</dt><dd>Data and security controls come before tool deployment. Delay the main project to build the foundation.</dd><dt>Absorption First</dt><dd>Size the portfolio to the organisation&#x27;s capacity for change. Pilot small rather than force a big rollout.</dd><dt>Outcome First</dt><dd>Sequence by fit with the North Star vision and by reversibility. Low-reversibility projects get a cautious pilot.</dd><dt>Architecture Debt</dt><dd>Interest paid when tools are prioritised before data and security foundations. Later integration costs more.</dd><dt>Anchor bias</dt><dd>The first initiative reviewed, often with a visible sponsor, gets a high score that skews all later scores.</dd><dt>Dependency mapping</dt><dd>Ask what must be true for each initiative to succeed, then build that order into the roadmap.</dd></dl>
+  <h2 class="box" style="margin-top:32px">3 things to remember</h2><ol class="remember"><li>Sequence before you scale: data and security controls come before tools, and change capacity caps how many projects run at once.</li><li>High impact with low feasibility is not a no. It is Invest in Prerequisites First.</li><li>Weights and calibration are governance decisions for executives, and every decision needs a written rationale.</li></ol>
+ </aside>
+</div>
+</section>
+<section class="page" tabindex="-1" id="features-1" data-label="Features" aria-label="Features">
+<p class="kicker">Features</p><h2 class="lead">In the field</h2><p class="dayrule">Today</p><article class="feature" id="article-1" data-id="ms-use-case-scoring"><div class="fhead"><p class="kicker">Feature: Course 1, Module 3</p><button type="button" class="star" aria-pressed="false" data-id="ms-use-case-scoring" data-page="features-1" data-headline="Microsoft ranks AI use cases like the matrix does: value first, feasibility second" data-kicker="Feature: Course 1, Module 3" data-added="2026-12-07" aria-label="Save article: Microsoft ranks AI use cases like the matrix does: value first, feasibility second"><span aria-hidden="true">☆</span> Save</button></div><h3>Microsoft ranks AI use cases like the matrix does: value first, feasibility second</h3><p class="standfirst small">Microsoft&#x27;s own adoption framework scores use cases on impact and feasibility, then shortlists 3 to 5. It mirrors the course matrix, with one step added before scoring: take a data inventory.</p><p class="meta">Ernie, from 2 sources</p><div class="cols"><p>Microsoft&#x27;s Cloud Adoption Framework tells organisations to prioritise AI use cases in three steps <sup><a href="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/plan" target="_blank" rel="noopener" title="Microsoft Learn: Plan for AI adoption - Cloud Adoption Framework">[1]</a></sup>. First, evaluate each use case against current AI maturity and resources, including data availability, technical infrastructure and staffing capacity. Second, rank by strategic value and implementation feasibility, scoring each on business impact, technical complexity, resource requirements and alignment with organisational goals. Third, build a prioritised roadmap with success criteria, timelines and resource requirements for each use case <sup><a href="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/plan" target="_blank" rel="noopener" title="Microsoft Learn: Plan for AI adoption - Cloud Adoption Framework">[1]</a></sup>.</p><p>That is the same two-axis logic as the course matrix: Business Impact against Technical Feasibility. The page adds a quiet step before any scoring. Inventory your data assets and evaluate their quality, which Microsoft says helps prioritise use cases based on available data <sup><a href="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/plan" target="_blank" rel="noopener" title="Microsoft Learn: Plan for AI adoption - Cloud Adoption Framework">[1]</a></sup>. In course terms, the inventory is where foundational work such as data hygiene earns its place on the list.</p><p>Microsoft&#x27;s training material adds discipline on volume. Discovery workshops with process owners capture candidate use cases, estimate impact, assess feasibility and risk, and narrow the list to 3 to 5 top candidates, ranked by value, data readiness and time to value <sup><a href="https://learn.microsoft.com/en-us/training/modules/scale-ai/2-unlock-ai-value" target="_blank" rel="noopener" title="Microsoft Learn: Unlock AI value (Scale AI in your organization)">[2]</a></sup>. The stated aim is to avoid pilot sprawl <sup><a href="https://learn.microsoft.com/en-us/training/modules/scale-ai/2-unlock-ai-value" target="_blank" rel="noopener" title="Microsoft Learn: Unlock AI value (Scale AI in your organization)">[2]</a></sup>. A shortlist of 3 to 5 is far smaller than the 12-initiative portfolio in the course example, which shows the matrix sorting a long list rather than funding all of it.</p><p>Two cautions. Neither page gives numeric weights or a fixed scale <sup><a href="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/plan" target="_blank" rel="noopener" title="Microsoft Learn: Plan for AI adoption - Cloud Adoption Framework">[1]</a></sup><sup><a href="https://learn.microsoft.com/en-us/training/modules/scale-ai/2-unlock-ai-value" target="_blank" rel="noopener" title="Microsoft Learn: Unlock AI value (Scale AI in your organization)">[2]</a></sup>, so the weighting stays your governance decision. And the framework suggests starting proofs of concept with internal, non-customer-facing projects, and adding 20 to 30% contingency time to estimates <sup><a href="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/plan" target="_blank" rel="noopener" title="Microsoft Learn: Plan for AI adoption - Cloud Adoption Framework">[1]</a></sup>. That is Truth in Timeline applied to delivery.</p><p>What this means for the course: the matrix is not a classroom toy. It matches how the vendor itself tells customers to rank work. The plan page sets out no separate dependency-mapping step <sup><a href="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/plan" target="_blank" rel="noopener" title="Microsoft Learn: Plan for AI adoption - Cloud Adoption Framework">[1]</a></sup>, and the course treats that step as essential before you finalise a sequence. That part is left to you.</p></div><div class="refs"><h4>References</h4><ol><li><a href="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/plan" target="_blank" rel="noopener">Plan for AI adoption - Cloud Adoption Framework</a>, Microsoft Learn, Oct 2026</li><li><a href="https://learn.microsoft.com/en-us/training/modules/scale-ai/2-unlock-ai-value" target="_blank" rel="noopener">Unlock AI value (Scale AI in your organization)</a>, Microsoft Learn, Jul 2026</li></ol></div></article><article class="feature" id="article-2" data-id="reversibility-agents"><div class="fhead"><p class="kicker">Feature: Course 1, Module 3</p><button type="button" class="star" aria-pressed="false" data-id="reversibility-agents" data-page="features-1" data-headline="Reversibility decides which AI agents earn funding, says Microsoft" data-kicker="Feature: Course 1, Module 3" data-added="2026-12-07" aria-label="Save article: Reversibility decides which AI agents earn funding, says Microsoft"><span aria-hidden="true">☆</span> Save</button></div><h3>Reversibility decides which AI agents earn funding, says Microsoft</h3><p class="standfirst small">Microsoft&#x27;s readiness guidance for AI agents ranks candidates on impact, desirability and feasibility, then screens out actions that are hard to undo. It is the Outcome First guardrail written as a checklist.</p><p class="meta">Ernie, from 2 sources</p><div class="cols"><p>Microsoft&#x27;s readiness guidance for AI agents ranks candidates on three things: business impact, user desirability and technical feasibility <sup><a href="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/organizational-readiness" target="_blank" rel="noopener" title="Microsoft Learn: Organizational readiness for AI agents - Cloud Adoption Framework">[1]</a></sup>. It then adds a screen the course would call Outcome First. Weak candidates involve unknown risks or actions that are hard to undo, such as payments or customer commitments. Strong ones are cases where the consequences of an incorrect action are reversible or contained <sup><a href="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/organizational-readiness" target="_blank" rel="noopener" title="Microsoft Learn: Organizational readiness for AI agents - Cloud Adoption Framework">[1]</a></sup>.</p><p>The course makes the same point with a contrast: an agent that executes financial transactions carries far more risk than one that summarises meeting notes. Microsoft turns that contrast into a test you can apply to every candidate. It also says that unless a system is low complexity, use cases should start with a single agent test, and that fixed, predictable steps suit conventional workflow automation <sup><a href="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/organizational-readiness" target="_blank" rel="noopener" title="Microsoft Learn: Organizational readiness for AI agents - Cloud Adoption Framework">[1]</a></sup>.</p><p>The page puts ownership next to risk. Its blunt line: &quot;Agents fail more often from unclear ownership than from technical problems.&quot; <sup><a href="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/organizational-readiness" target="_blank" rel="noopener" title="Microsoft Learn: Organizational readiness for AI agents - Cloud Adoption Framework">[1]</a></sup> Business owners accept the agent&#x27;s residual risk, while risk and compliance teams define the criteria and review higher-risk use cases <sup><a href="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/organizational-readiness" target="_blank" rel="noopener" title="Microsoft Learn: Organizational readiness for AI agents - Cloud Adoption Framework">[1]</a></sup>. It also asks for stop criteria, because pilots without them rarely end, and for a business baseline measured before deployment. Afterwards you expand, improve or retire the agent <sup><a href="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/organizational-readiness" target="_blank" rel="noopener" title="Microsoft Learn: Organizational readiness for AI agents - Cloud Adoption Framework">[1]</a></sup>.</p><p>Microsoft&#x27;s 2025 Work Trend Index points the same way on oversight. It advises requiring human oversight only for high-stakes or nuanced decisions, and tells leaders to set their human-agent ratio <sup><a href="https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born" target="_blank" rel="noopener" title="Microsoft WorkLab: 2025: The year the Frontier Firm is born">[2]</a></sup>. Oversight is a dial you set by the stakes, not a switch.</p><p>What this means for the course: Outcome First says high-impact, low-reversibility projects get a cautious pilot. Module 1 links conservative risk appetite to reversibility. Microsoft&#x27;s checklist gives you the three questions to ask of any agent: can we undo it, who owns the residual risk, and when do we stop?</p></div><div class="refs"><h4>References</h4><ol><li><a href="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/organizational-readiness" target="_blank" rel="noopener">Organizational readiness for AI agents - Cloud Adoption Framework</a>, Microsoft Learn, Nov 2026</li><li><a href="https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born" target="_blank" rel="noopener">2025: The year the Frontier Firm is born</a>, Microsoft WorkLab, Apr 2025</li></ol></div></article>
+</section>
+<section class="page" tabindex="-1" id="features-2" data-label="Features 2" aria-label="Features 2">
+<p class="kicker">Features, continued</p><h2 class="sr-only">In the field, continued</h2><article class="feature" id="article-3" data-id="legacy-architecture-first"><div class="fhead"><p class="kicker">Feature: Course 1, Module 3</p><button type="button" class="star" aria-pressed="false" data-id="legacy-architecture-first" data-page="features-2" data-headline="Architecture First: why legacy data cannot power autonomous AI" data-kicker="Feature: Course 1, Module 3" data-added="2026-12-07" aria-label="Save article: Architecture First: why legacy data cannot power autonomous AI"><span aria-hidden="true">☆</span> Save</button></div><h3>Architecture First: why legacy data cannot power autonomous AI</h3><p class="standfirst small">Deloitte&#x27;s enterprise survey finds 37% of organisations still use AI at surface level, and says legacy architectures cannot power autonomous AI. Microsoft&#x27;s first move is a data inventory.</p><p class="meta">Ernie, from 2 sources</p><div class="cols"><p>Deloitte&#x27;s State of AI in the Enterprise report draws on a survey fielded in August and September 2025. It finds 34% of organisations deeply transforming with AI, while 37% use it only at a surface level <sup><a href="https://www.deloitte.com/global/en/issues/generative-ai/state-of-ai-in-enterprise.html" target="_blank" rel="noopener" title="Deloitte: The State of AI in the Enterprise">[1]</a></sup>. The gap between ambition and results is wide: 74% hope to grow revenue through AI, and 20% already do <sup><a href="https://www.deloitte.com/global/en/issues/generative-ai/state-of-ai-in-enterprise.html" target="_blank" rel="noopener" title="Deloitte: The State of AI in the Enterprise">[1]</a></sup>.</p><p>The report names one blocker the course would call Architecture Debt: legacy data and infrastructure architectures cannot power real-time, autonomous AI <sup><a href="https://www.deloitte.com/global/en/issues/generative-ai/state-of-ai-in-enterprise.html" target="_blank" rel="noopener" title="Deloitte: The State of AI in the Enterprise">[1]</a></sup>. The organisations it describes as ahead build privacy, sovereignty and security in by design rather than adding them later <sup><a href="https://www.deloitte.com/global/en/issues/generative-ai/state-of-ai-in-enterprise.html" target="_blank" rel="noopener" title="Deloitte: The State of AI in the Enterprise">[1]</a></sup>.</p><p>The course&#x27;s Architecture First guardrail says every tool deployment should be preceded by the data and security controls it needs. Skip that and you pay interest on the debt: each integration on a fragile data layer costs more than the last. Microsoft&#x27;s Plan for AI adoption page gives the practical first move. Inventory your data assets and evaluate their quality, then use the result to rank use cases <sup><a href="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/plan" target="_blank" rel="noopener" title="Microsoft Learn: Plan for AI adoption - Cloud Adoption Framework">[2]</a></sup>. Its maturity table maps skills and data readiness to the use cases each level can take on <sup><a href="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/plan" target="_blank" rel="noopener" title="Microsoft Learn: Plan for AI adoption - Cloud Adoption Framework">[2]</a></sup>.</p><p>A caution on what the numbers prove. The survey does not show that weak foundations alone explain the gap between 74% hoping for revenue growth and 20% getting it <sup><a href="https://www.deloitte.com/global/en/issues/generative-ai/state-of-ai-in-enterprise.html" target="_blank" rel="noopener" title="Deloitte: The State of AI in the Enterprise">[1]</a></sup>. Other factors, such as skills and change capacity, will play a part. What it does show is that leaders name architecture as a constraint, and that vendor guidance starts with data.</p><p>What this means for the course: in the matrix, a high-impact initiative with low feasibility often points to foundations. In the course example, Enterprise Data Hygiene scores 8 on impact and 4 on feasibility, and is funded immediately because Client Sentiment Analysis cannot start without it. That is Architecture First applied: the unglamorous project goes first.</p></div><div class="refs"><h4>References</h4><ol><li><a href="https://www.deloitte.com/global/en/issues/generative-ai/state-of-ai-in-enterprise.html" target="_blank" rel="noopener">The State of AI in the Enterprise</a>, Deloitte, 2026</li><li><a href="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/plan" target="_blank" rel="noopener">Plan for AI adoption - Cloud Adoption Framework</a>, Microsoft Learn, Oct 2026</li></ol></div></article><article class="feature" id="article-4" data-id="absorption-first-scale-fast"><div class="fhead"><p class="kicker">Feature: Course 1, Module 3</p><button type="button" class="star" aria-pressed="false" data-id="absorption-first-scale-fast" data-page="features-2" data-headline="Absorption First meets &quot;scale fast&quot;: two views on the pace of AI" data-kicker="Feature: Course 1, Module 3" data-added="2026-12-07" aria-label="Save article: Absorption First meets &quot;scale fast&quot;: two views on the pace of AI"><span aria-hidden="true">☆</span> Save</button></div><h3>Absorption First meets &quot;scale fast&quot;: two views on the pace of AI</h3><p class="standfirst small">Microsoft&#x27;s Work Trend Index says the time for pilots alone has passed. The course says pace must match change capacity. Both hold if scale runs through a managed funnel, not a crowd of pilots.</p><p class="meta">Ernie, from 2 sources</p><div class="cols"><p>Microsoft&#x27;s 2025 Work Trend Index argues that &quot;the time for pilots alone has passed.&quot; <sup><a href="https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born" target="_blank" rel="noopener" title="Microsoft WorkLab: 2025: The year the Frontier Firm is born">[1]</a></sup> It reports that 24% of leaders say AI is deployed organisation-wide, while 12% remain in pilot mode. Its advice is to get to broad scale fast <sup><a href="https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born" target="_blank" rel="noopener" title="Microsoft WorkLab: 2025: The year the Frontier Firm is born">[1]</a></sup>.</p><p>That sounds like the opposite of Absorption First. The course says to size your portfolio to the organisation&#x27;s capacity for change, delay even a good project when teams are saturated, and pilot with a smaller group before a large rollout. Exceed the limit and you get burnout, low adoption and wasted investment.</p><p>The same report shows what capacity looks like in practice. 47% of leaders list upskilling existing employees as a top strategy, and 51% of managers expect AI training to be a key team responsibility within five years <sup><a href="https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born" target="_blank" rel="noopener" title="Microsoft WorkLab: 2025: The year the Frontier Firm is born">[1]</a></sup>. It recommends that every employee develop AI literacy <sup><a href="https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born" target="_blank" rel="noopener" title="Microsoft WorkLab: 2025: The year the Frontier Firm is born">[1]</a></sup>. Absorption is a people problem before it is a technology one.</p><p>Microsoft Learn describes the middle path. Discovery workshops narrow the list to 3 to 5 candidates to avoid pilot sprawl. A Center of Excellence handles intake, prioritisation and reuse, and landing zones support the route from proof of concept to production <sup><a href="https://learn.microsoft.com/en-us/training/modules/scale-ai/2-unlock-ai-value" target="_blank" rel="noopener" title="Microsoft Learn: Unlock AI value (Scale AI in your organization)">[2]</a></sup>. Scale comes through a managed funnel, not through more simultaneous pilots.</p><p>What this means for the course: the two views are reconcilable. Pilots are not the enemy, but unmanaged ones are. Use Absorption First as the throttle on how many initiatives run at once, and use the matrix to decide which ones. Ignoring change management bandwidth is one of the three common sequencing errors, and it shows up here as too many launches, not too few.</p></div><div class="refs"><h4>References</h4><ol><li><a href="https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born" target="_blank" rel="noopener">2025: The year the Frontier Firm is born</a>, Microsoft WorkLab, Apr 2025</li><li><a href="https://learn.microsoft.com/en-us/training/modules/scale-ai/2-unlock-ai-value" target="_blank" rel="noopener">Unlock AI value (Scale AI in your organization)</a>, Microsoft Learn, Jul 2026</li></ol></div></article>
+</section>
+<section class="page" tabindex="-1" id="recaps-1" data-label="Recaps" aria-label="Recaps">
+<p class="kicker">Recaps</p><h2 class="lead">The story so far</h2><div class="grid2"><article class="recap"><p class="kicker">Course 1, Module 2</p><h3>Synthesise your North Star AI vision</h3><p class="meta">Learned 6 Dec 2026</p><ul><li>A North Star vision is a governance document that codifies the executive&#x27;s judgement on risk, reward and capital allocation.</li><li>Filter 3 to 5 signals that change your value chain; vendor hype and press releases are noise.</li><li>Timeline buffers for data cleanup and talent turn a 6-month plan into the 18 months it needs.</li><li>The Precision Formula names the date, business unit, capability, outcome and baseline.</li><li>Will not clauses and a transformation sequence set hard stops and the order of rollout.</li></ul></article><article class="recap"><p class="kicker">Course 1, Module 1</p><h3>The Five-Level AI Maturity Model</h3><p class="meta">Learned 4 Dec 2026</p><ul><li>Five levels: isolated experiments, managed, integrated, optimised, AI-native operations.</li><li>Level 1 is shadow AI and uncoordinated pilots; Level 2 labels at least 60% of critical business data.</li><li>Diagnose four dimensions: data readiness, security posture, talent architecture, financial and licensing.</li><li>Risk appetite (conservative, moderate, aggressive) decides what to authorise, defer and prevent at each level.</li><li>Before execution, check data, security, talent and financial readiness.</li></ul></article></div>
+</section>
+<section class="page" tabindex="-1" id="frameworks" data-label="Frameworks" aria-label="Frameworks">
+<p class="kicker">Toolkit</p><h2 class="lead">Frameworks and weak spots</h2><div class="grid2"><article class="fw"><p class="kicker">Course 1, Module 3</p><h3>Three guardrails for AI sequencing</h3><p class="meta">Rules that separate a durable roadmap from a fragile one.</p><ol><li>Architecture First: data and security controls before tools</li><li>Absorption First: match the pace to change capacity</li><li>Outcome First: value-anchored and reversibility-conscious</li></ol></article><article class="fw"><p class="kicker">Course 1, Module 3</p><h3>Five steps to build the prioritisation matrix</h3><p class="meta">Turns a list of initiatives into documented executive decisions.</p><ol><li>Define and weight criteria: Business Impact, Technical Feasibility</li><li>Populate the inventory, including foundational work</li><li>Score consistently, calibrating for anchor bias</li><li>Map dependencies before finalising the sequence</li><li>Translate quadrant placement into authorisation language</li></ol></article><article class="fw"><p class="kicker">Course 1, Module 3</p><h3>Matrix quadrants and decisions</h3><p class="meta">Each quadrant maps to one authorisation command.</p><ol><li>High Impact, High Feasibility: Authorize</li><li>High Impact, Low Feasibility: Invest in Prerequisites First</li><li>Low Impact, High Feasibility: Pilot with Conditions</li><li>Low Impact, Low Feasibility: Decline (or Defer)</li></ol></article><article class="fw"><p class="kicker">Course 1, Module 3</p><h3>Sequencing rules by initiative type</h3><p class="meta">What must be true before each type of AI initiative is authorised.</p><ol><li>Infrastructure: roadmap alignment, confirmed budget, defined ownership</li><li>Workflow Automation: stable processes, clean data sources, clear metrics</li><li>Decision Augmentation: reliable unbiased data, defined roles, human checks</li><li>Agentic AI: containment, ethical review, clear accountability</li></ol></article><article class="fw"><p class="kicker">Course 1, Module 2</p><h3>Four steps to a North Star vision</h3><p class="meta">Turns market pressure and internal reality into one executable, governed vision.</p><ol><li>Filter market signals from noise</li><li>Map against your maturity profile with timeline buffers</li><li>Define the Capability Horizon with precision</li><li>Embed guardrails and a transformation sequence</li></ol></article><article class="fw"><p class="kicker">Course 1, Module 2</p><h3>The Precision Formula</h3><p class="meta">The sentence structure that makes a vision measurable and fundable.</p><ol><li>By [Date]</li><li>[Business Unit] will use [Specific AI Capability]</li><li>to achieve [Measurable Outcome]</li><li>improving [Current Metric] by [X%]</li></ol></article></div><div class="weak"><h2 class="box">Weak spots</h2><ul><li><b>Risk appetite matrix</b> (0 of 1 right). Each cell mixes a maturity level with an appetite, so authorise, defer and prevent lists are easy to swap between cells. <i>Tip: Fix the level first, then the appetite. Prevent always protects the human checkpoint: human-in-the-loop, off-switch, critical data.</i></li></ul></div>
+</section>
+<section class="page" tabindex="-1" id="quiz" data-label="Quiz" aria-label="Quiz">
+<p class="kicker">Puzzle page</p><h2 class="lead">Today's quiz</h2>
+<div class="qwrap"><div id="quizlive"></div>
+<div class="printkey"><ol><li><b>A COO wants a predictive sales tool authorised, but the customer data it needs is uncleaned. Which guardrail says to build the foundation first?</b><ol type='A'><li>Architecture First</li><li>Absorption First</li><li>Outcome First</li><li>Signal vs noise</li></ol></li><li><b>Which is NOT one of the three common sequencing errors at the executive level?</b><ol type='A'><li>Over-indexing on competitive pressure</li><li>Under-weighting data prerequisites</li><li>Scoring initiatives without weighting criteria</li><li>Ignoring change management bandwidth</li></ol></li><li><b>An initiative scores high on Business Impact but low on Technical Feasibility. What is the authorisation decision?</b><ol type='A'><li>Authorize</li><li>Pilot with Conditions</li><li>Decline (or Defer)</li><li>Invest in Prerequisites First</li></ol></li><li><b>What does the Precision Formula open with?</b><ol type='A'><li>The business unit</li><li>The date</li><li>The specific AI capability</li><li>The baseline metric</li></ol></li><li><b>Which risk appetite puts compliance, security and reversibility first?</b><ol type='A'><li>Moderate</li><li>Aggressive</li><li>Conservative</li><li>Level 2 Managed</li></ol></li></ol><h2 class="box">Answers</h2><ol><li>A: Architecture First puts data and security controls before tool deployment.</li><li>C: The three errors are competitive pressure, under-weighted data prerequisites and ignored change bandwidth.</li><li>D: High Impact with Low Feasibility maps to Invest in Prerequisites First.</li><li>B: It opens &#x27;By [Date]&#x27;, then business unit, capability, outcome and baseline.</li><li>C: Conservative prioritises compliance, security and reversibility. Moderate wants speed with checkpoints; aggressive accepts rework.</li></ol></div></div>
+<div class="back saved"><h2 class="box">Your saved articles</h2><ul id="savedlist"><li class="empty">Star an article to save it here.</li></ul>
+<div class="qnav" id="savedtools" hidden><button type="button" id="copysaved">Copy saved list</button><span class="copied" id="savedmsg" role="status"></span></div>
+<p class="hint">Saved in this browser only. Copy the list and paste it into /ernie to keep it in your notes.</p></div>
+<div class="back"><h2 class="box">Back issues</h2><ul id="backissues"><li class="empty">Back issues are listed on the published site.</li></ul></div>
+</section>
+</main>
+<nav class="pager" aria-label="Pages">
+ <button type="button" id="prev" class="side side-prev" aria-label="Previous page"><span aria-hidden="true">&lsaquo;</span><span class="tip" aria-hidden="true"></span></button>
+ <span class="count" id="count" aria-live="polite"></span>
+ <button type="button" id="next" class="side side-next" aria-label="Next page"><span aria-hidden="true">&rsaquo;</span><span class="tip" aria-hidden="true"></span></button>
+</nav>
+<footer>Built by Ernie from Adam Aziz's course notes, with feature articles drawn from the cited sources. Course content summarised for study, not official Microsoft or Coursera material.</footer>
+</div>
+<script type="application/json" id="quiz-data">{"date": "2026-12-07", "date_label": "07-Dec-2026", "edition": 2, "questions": [{"q": "A COO wants a predictive sales tool authorised, but the customer data it needs is uncleaned. Which guardrail says to build the foundation first?", "options": ["Architecture First", "Absorption First", "Outcome First", "Signal vs noise"], "answer": 0, "why": "Architecture First puts data and security controls before tool deployment.", "module": "Course 1, Module 3", "topic": "Architecture First"}, {"q": "Which is NOT one of the three common sequencing errors at the executive level?", "options": ["Over-indexing on competitive pressure", "Under-weighting data prerequisites", "Scoring initiatives without weighting criteria", "Ignoring change management bandwidth"], "answer": 2, "why": "The three errors are competitive pressure, under-weighted data prerequisites and ignored change bandwidth.", "module": "Course 1, Module 3", "topic": "Sequencing errors"}, {"q": "An initiative scores high on Business Impact but low on Technical Feasibility. What is the authorisation decision?", "options": ["Authorize", "Pilot with Conditions", "Decline (or Defer)", "Invest in Prerequisites First"], "answer": 3, "why": "High Impact with Low Feasibility maps to Invest in Prerequisites First.", "module": "Course 1, Module 3", "topic": "Matrix quadrants"}, {"q": "What does the Precision Formula open with?", "options": ["The business unit", "The date", "The specific AI capability", "The baseline metric"], "answer": 1, "why": "It opens 'By [Date]', then business unit, capability, outcome and baseline.", "module": "Course 1, Module 2", "topic": "Precision Formula"}, {"q": "Which risk appetite puts compliance, security and reversibility first?", "options": ["Moderate", "Aggressive", "Conservative", "Level 2 Managed"], "answer": 2, "why": "Conservative prioritises compliance, security and reversibility. Moderate wants speed with checkpoints; aggressive accepts rework.", "module": "Course 1, Module 1", "topic": "Risk appetite matrix"}], "saved": []}</script>
+<script>
+(function(){
+var root=document.documentElement,tb=document.getElementById('theme');
+function setTheme(t){root.setAttribute('data-theme',t);tb.textContent=t==='dark'?'Light':'Dark';tb.setAttribute('aria-label','Switch to '+(t==='dark'?'light':'dark')+' theme');}
+var saved=null;try{saved=localStorage.getItem('ernie-theme')}catch(e){}
+setTheme(saved||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));
+tb.onclick=function(){var t=root.getAttribute('data-theme')==='dark'?'light':'dark';setTheme(t);try{localStorage.setItem('ernie-theme',t)}catch(e){}};
+
+var pages=[].slice.call(document.querySelectorAll('.page')),cur=0,main=document.getElementById('main');
+var motion=!matchMedia('(prefers-reduced-motion: reduce)').matches,flip=null,raf=null;
+var prevB=document.getElementById('prev'),nextB=document.getElementById('next');
+function label(i){return 'Go to page '+(i+1)+': '+pages[i].getAttribute('data-label');}
+function setPage(i,push,focus){cur=i;
+ pages.forEach(function(p,j){p.classList.toggle('on',j===cur)});sheet.classList.toggle('inside',cur>0);
+ document.getElementById('count').textContent='Page '+(cur+1)+' of '+pages.length;
+ document.getElementById('pagelabel').textContent=pages[cur].getAttribute('data-label');
+ prevB.style.visibility=cur===0?'hidden':'visible';nextB.style.visibility=cur===pages.length-1?'hidden':'visible';
+ if(cur>0){prevB.setAttribute('aria-label',label(cur-1));prevB.querySelector('.tip').textContent=label(cur-1);}
+ if(cur<pages.length-1){nextB.setAttribute('aria-label',label(cur+1));nextB.querySelector('.tip').textContent=label(cur+1);}
+ if(push!==false&&location.hash!=='#'+pages[cur].id)history.replaceState(null,'','#'+pages[cur].id);
+ if(focus){var h=pages[cur].querySelector('h2')||pages[cur];if(h!==pages[cur])h.setAttribute('tabindex','-1');h.focus({preventScroll:true});}}
+function mainTop(){return main.getBoundingClientRect().top+window.scrollY;}
+function mk(cls,parent){var d=document.createElement('div');d.className=cls;parent.appendChild(d);return d;}
+var sheet=document.querySelector('.sheet');
+function snapOf(i,top){var r=sheet.getBoundingClientRect(),c=sheet.cloneNode(true);
+ [].forEach.call(c.querySelectorAll('.side,script'),function(x){x.parentNode.removeChild(x)});
+ [].forEach.call(c.querySelectorAll('[id]'),function(x){x.removeAttribute('id')});
+ [].forEach.call(c.querySelectorAll('.page'),function(p,j){p.classList.toggle('on',j===i)});
+ c.classList.add('snap');c.classList.toggle('inside',i>0);c.setAttribute('inert','');
+ c.style.left=r.left+'px';c.style.top=top+'px';c.style.width=r.width+'px';return c;}
+function begin(to,cy){if(flip)end(flip,true,false,true);
+ var dir=to>cur?'next':'prev',sy=window.scrollY,w=document.documentElement.clientWidth,h=window.innerHeight;
+ var top0=sheet.getBoundingClientRect().top+sy;
+ var curl=document.createElement('div');curl.className='curl';curl.setAttribute('aria-hidden','true');
+ var ush=mk('band',curl),front=mk('cview',curl),fw=mk('flapw',curl),flap=mk('flap',fw);
+ var li=dir==='next'?cur:to,lt=dir==='next'?top0-sy:top0;
+ front.appendChild(snapOf(li,lt));var back=snapOf(li,lt);back.classList.add('ghost');flap.appendChild(back);var fsh=mk('band',flap);
+ document.body.appendChild(curl);main.classList.add('turning');
+ var f={dir:dir,to:to,from:cur,sy:sy,w:w,h:h,curl:curl,front:front,flap:flap,fw:fw,ush:ush,fsh:fsh,p:0};
+ f.C={x:w,y:cy==null?h:cy};f.T={x:-w-30,y:f.C.y};
+ if(dir==='next'){setPage(to,false,false);window.scrollTo(0,0);}
+ place(f,dir==='next'?f.C:f.T);flip=f;return f;}
+function clipPoly(pts,n,M,keep){var out=[];for(var i=0;i<pts.length;i++){var A=pts[i],B=pts[(i+1)%pts.length];
+ var a=keep*((A.x-M.x)*n.x+(A.y-M.y)*n.y),b=keep*((B.x-M.x)*n.x+(B.y-M.y)*n.y);
+ if(a<=0)out.push(A);if((a<0&&b>0)||(a>0&&b<0)){var t=a/(a-b);out.push({x:A.x+(B.x-A.x)*t,y:A.y+(B.y-A.y)*t});}}return out;}
+function poly(p){return p.length<3?'polygon(0 0,0 0,0 0)':'polygon('+p.map(function(q){return q.x.toFixed(1)+'px '+q.y.toFixed(1)+'px'}).join(',')+')';}
+function band(el,M,ang,side,h,stops){el.style.width='6000px';el.style.height=h+'px';el.style.left=(M.x-3000)+'px';
+ el.style.top=(side>0?M.y-h:M.y)+'px';el.style.transformOrigin=side>0?'50% 100%':'50% 0';el.style.transform='rotate('+ang.toFixed(2)+'deg)';
+ el.style.background='linear-gradient('+(side>0?'to top':'to bottom')+','+stops+')';}
+function place(f,P){var C=f.C,S={x:0,y:C.y},w=f.w,h=f.h;
+ var sx=P.x-S.x,sy=P.y-S.y,sd=Math.sqrt(sx*sx+sy*sy);if(sd>w){P={x:S.x+sx*w/sd,y:S.y+sy*w/sd};}
+ f.P=P;f.p=Math.max(0,Math.min(1,(C.x-P.x)/(C.x-f.T.x)));
+ var vx=C.x-P.x,vy=C.y-P.y,len=Math.sqrt(vx*vx+vy*vy);
+ if(len<0.5){f.front.style.clipPath='none';f.fw.style.display='none';f.ush.style.display='none';return;}
+ f.fw.style.display='';f.ush.style.display='';
+ var n={x:vx/len,y:vy/len},M={x:(C.x+P.x)/2,y:(C.y+P.y)/2},d={x:-n.y,y:n.x};
+ var rect=[{x:0,y:0},{x:w,y:0},{x:w,y:h},{x:0,y:h}];
+ f.front.style.clipPath=poly(clipPoly(rect,n,M,1));
+ var gone=clipPoly(rect,n,M,-1);f.flap.style.clipPath=poly(gone);
+ var a=d.x*d.x-d.y*d.y,b=2*d.x*d.y,c=b,e=d.y*d.y-d.x*d.x;
+ f.flap.style.transform='matrix('+[a,b,c,e,M.x-(a*M.x+c*M.y),M.y-(b*M.x+e*M.y)].map(function(v){return v.toFixed(4)}).join(',')+')';
+ var ang=Math.atan2(d.y,d.x)*57.2958,k=Math.min(1,len/120),fold=Math.max(24,Math.min(110,len*0.35));
+ band(f.ush,M,ang,1,Math.min(70,20+len*0.2),'rgba(0,0,0,'+(0.32*k).toFixed(3)+'),rgba(0,0,0,0)');
+ band(f.fsh,M,ang,1,fold,'rgba(0,0,0,.22) 0,rgba(255,255,255,.38) 9%,rgba(0,0,0,.10) 40%,rgba(0,0,0,0) 100%');}
+function pathP(f,p){var q=f.dir==='next'?p:1-p;return{x:f.C.x+(f.T.x-f.C.x)*q,y:f.C.y-Math.sin(Math.PI*q)*f.h*0.2};}
+function turnTo(f,p){place(f,pathP(f,p));}
+function end(f,ok,focus,quick){if(raf){cancelAnimationFrame(raf);raf=null;}
+ if(f.curl&&f.curl.parentNode)f.curl.parentNode.removeChild(f.curl);
+ main.classList.remove('turning');flip=null;
+ if(f.dir==='next'){if(ok)setPage(f.to,true,focus&&!quick);else{setPage(f.from,true,false);window.scrollTo(0,f.sy);}}
+ else{if(ok){setPage(f.to,true,focus&&!quick);window.scrollTo(0,0);}else setPage(f.from,true,false);}}
+function tween(f,to,ms,done){var A=f.P,B=pathP(f,to),t0=null,lift=f.h*0.16*Math.min(1,Math.abs(B.x-A.x)/f.w);
+ function step(t){if(t0===null)t0=t;var x=Math.min(1,(t-t0)/ms),e=x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;
+  place(f,{x:A.x+(B.x-A.x)*e,y:A.y+(B.y-A.y)*e-Math.sin(Math.PI*e)*lift});
+  if(x<1)raf=requestAnimationFrame(step);else{raf=null;done();}}
+ raf=requestAnimationFrame(step);}
+function show(i,push,focus){var to=Math.max(0,Math.min(pages.length-1,i));
+ if(to===cur||!motion||!pages[cur].classList.contains('on')){if(flip)end(flip,true,false,true);var moved=to!==cur&&pages[cur].classList.contains('on');setPage(to,push,focus);if(moved)window.scrollTo(0,0);return;}
+ var f=begin(to);tween(f,1,820,function(){end(f,true,focus)});}
+function byId(id){for(var i=0;i<pages.length;i++)if(pages[i].id===id)return i;return 0;}
+prevB.onclick=function(){show(cur-1,true,true)};
+nextB.onclick=function(){show(cur+1,true,true)};
+[].forEach.call(document.querySelectorAll('[data-goto]'),function(b){b.onclick=function(){var t=b.getAttribute('data-art');show(byId(b.getAttribute('data-goto')),true,!t);
+ if(t){var go=function(){var a=document.getElementById(t);if(a){var h=a.querySelector('h3');h.setAttribute('tabindex','-1');a.scrollIntoView();h.focus({preventScroll:true});}};if(flip){var w=setInterval(function(){if(!flip){clearInterval(w);go();}},50);}else go();}}});
+window.addEventListener('hashchange',function(){var i=byId(location.hash.slice(1));if(i!==cur)show(i,false,true)});
+document.addEventListener('keydown',function(ev){
+ if(ev.target.tagName==='INPUT'||ev.target.tagName==='TEXTAREA'||ev.altKey||ev.ctrlKey||ev.metaKey)return;
+ if(ev.key==='ArrowRight'){show(cur+1,true,true);}else if(ev.key==='ArrowLeft'){show(cur-1,true,true);}
+ else if(pages[cur].id==='quiz'){quizKey(ev);}});
+var drag=null,dragged=false;
+main.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse'||flip)return;drag={x:e.clientX,y:e.clientY,id:e.pointerId,f:null,lx:e.clientX,lt:performance.now(),v:0};dragged=false;});
+main.addEventListener('pointermove',function(e){if(!drag||e.pointerId!==drag.id)return;var dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+ if(!drag.f){if(Math.abs(dy)>14&&Math.abs(dy)>Math.abs(dx)*1.6){drag=null;return;}
+  if(Math.abs(dx)<14||Math.abs(dx)<Math.abs(dy)*0.9)return;
+  var to=cur+(dx<0?1:-1);if(to<0||to>=pages.length||!motion){drag=null;return;}
+  drag.f=begin(to,drag.y<window.innerHeight*0.4?0:window.innerHeight);dragged=true;try{main.setPointerCapture(e.pointerId)}catch(_){}}
+ var now=performance.now(),F=drag.f;
+ place(F,F.dir==='next'?{x:F.C.x+dx,y:F.C.y+dy}:{x:F.T.x+2*dx,y:F.C.y+dy});
+ drag.v=(e.clientX-drag.lx)/Math.max(1,now-drag.lt);drag.lx=e.clientX;drag.lt=now;});
+function release(e){if(!drag||e.pointerId!==drag.id)return;var d=drag;drag=null;if(!d.f)return;
+ var v=performance.now()-d.lt>120?0:d.v,fling=(d.f.dir==='next'?-v:v)>0.5,pr=d.f.dir==='next'?d.f.p:1-d.f.p,ok=pr>(d.f.dir==='next'?0.17:0.34)||fling,f=d.f;
+ tween(f,ok?1:0,Math.round(560*Math.abs((ok?1:0)-pr))+120,function(){end(f,ok,false)});}
+main.addEventListener('pointerup',release);main.addEventListener('pointercancel',release);
+main.addEventListener('click',function(e){if(dragged){e.preventDefault();e.stopPropagation();dragged=false;}},true);
+show(location.hash?byId(location.hash.slice(1)):0,false);
+
+var Q=JSON.parse(document.getElementById('quiz-data').textContent),qs=Q.questions,KEY='ernie-quiz-'+Q.date+'-'+Q.edition;
+var st;function fresh(){return{i:0,picks:qs.map(function(){return null}),order:qs.map(function(){return shuffle([0,1,2,3])})}}
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t;}return a;}
+try{st=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+if(!st||!st.picks||st.picks.length!==qs.length)st=fresh();
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+var host=document.getElementById('quizlive');
+function el(tag,cls,txt){var n=document.createElement(tag);if(cls)n.className=cls;if(txt!=null)n.textContent=txt;return n;}
+function render(focusFirst){host.innerHTML='';
+ if(st.i>=qs.length)return renderEnd();
+ var q=qs[st.i],pick=st.picks[st.i];
+ host.appendChild(el('p','qcount','Question '+(st.i+1)+' of '+qs.length+' · '+q.module));
+ var h=el('p','qtext',q.q);h.id='qtext';host.appendChild(h);
+ var box=el('div','opts');box.setAttribute('role','group');box.setAttribute('aria-labelledby','qtext');
+ st.order[st.i].forEach(function(oi,pos){var b=el('button','opt');b.type='button';
+  var k=el('span','k',String(pos+1));k.setAttribute('aria-hidden','true');b.appendChild(k);b.appendChild(el('span',null,q.options[oi]));
+  if(pick!==null){b.disabled=true;if(oi===q.answer)b.classList.add('right');else if(oi===pick)b.classList.add('wrong');}
+  b.onclick=function(){answer(oi)};box.appendChild(b);});
+ host.appendChild(box);
+ if(pick!==null){var ok=pick===q.answer,f=el('div','feedback '+(ok?'r':'w'));f.setAttribute('role','status');
+  var b=el('b',null,ok?'Right. ':'Not quite. ');f.appendChild(b);
+  f.appendChild(document.createTextNode((ok?'':'The answer is “'+q.options[q.answer]+'”. ')+q.why));host.appendChild(f);}
+ var nav=el('div','qnav'),back=el('button',null,'← Back');back.type='button';back.style.visibility=st.i===0?'hidden':'visible';
+ back.onclick=function(){st.i--;save();render(true)};nav.appendChild(back);
+ var nx=el('button',null,st.i===qs.length-1?'See my score →':'Next question →');nx.type='button';nx.id='qnext';
+ if(pick===null)nx.style.visibility='hidden';nx.onclick=next;nav.appendChild(nx);host.appendChild(nav);
+ host.appendChild(el('p','hint','Keys: 1 to 4 to answer, Enter for the next question.'));
+ if(focusFirst){var t=host.querySelector(pick===null?'.opt':'#qnext');if(t)t.focus();}}
+function answer(oi){if(st.picks[st.i]!==null)return;st.picks[st.i]=oi;save();render(false);var n=document.getElementById('qnext');if(n)n.focus();}
+function next(){st.i++;save();render(true);}
+function result(){var right=0,missed=[];qs.forEach(function(q,i){if(st.picks[i]===q.answer)right++;else missed.push('Q'+(i+1)+' ('+q.topic+')')});
+ return{right:right,missed:missed,line:'Ernie quiz '+Q.date_label+' (edition '+Q.edition+'): '+right+'/'+qs.length+(missed.length?', missed '+missed.join(', '):', all right')};}
+function renderEnd(){var r=result();
+ host.appendChild(el('p','qcount','Your score'));host.appendChild(el('p','score',r.right+' / '+qs.length));
+ if(r.missed.length){host.appendChild(el('p',null,'Worth another look:'));var ul=el('ul','missed');
+  qs.forEach(function(q,i){if(st.picks[i]!==q.answer)ul.appendChild(el('li',null,'Q'+(i+1)+': '+q.topic+' ('+q.module+')'))});host.appendChild(ul);}
+ else host.appendChild(el('p',null,'All right. Tomorrow’s edition moves to older modules.'));
+ var line=el('p','hint',r.line);var nav=el('div','qnav'),again=el('button',null,'Try again');again.type='button';again.onclick=function(){st=fresh();save();render(true)};
+ var cp=el('button',null,'Copy my result');cp.type='button';var msg=el('span','copied');msg.setAttribute('role','status');
+ cp.onclick=function(){var done=function(ok){if(ok){msg.textContent='Copied. Paste it into /ernie to log it.';}else{msg.textContent='Copy failed. Select the line below and copy it.';var sel=window.getSelection(),rg=document.createRange();rg.selectNodeContents(line);sel.removeAllRanges();sel.addRange(rg);}};
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(r.line).then(function(){done(true)},function(){done(fallback(r.line))});else{done(fallback(r.line));}};
+ var w=el('span');w.appendChild(cp);w.appendChild(msg);nav.appendChild(again);nav.appendChild(w);host.appendChild(nav);
+ host.appendChild(line);cp.focus();}
+function fallback(t){var a=document.createElement('textarea');a.value=t;a.style.position='absolute';a.style.left='-999px';document.body.appendChild(a);a.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}a.remove();return ok;}
+function quizKey(ev){if(st.i>=qs.length)return;var n=parseInt(ev.key,10);
+ if(n>=1&&n<=4&&st.picks[st.i]===null){ev.preventDefault();answer(st.order[st.i][n-1]);}
+ else if(ev.key==='Enter'&&st.picks[st.i]!==null&&ev.target.tagName!=='BUTTON'){ev.preventDefault();next();}}
+render(false);
+
+var SK='ernie-saved',RK='ernie-saved-removed',saved=[],removed=[];try{saved=JSON.parse(localStorage.getItem(SK))||[]}catch(e){}try{removed=JSON.parse(localStorage.getItem(RK))||[]}catch(e){}
+function saveS(){try{localStorage.setItem(SK,JSON.stringify(saved));localStorage.setItem(RK,JSON.stringify(removed))}catch(e){}}
+function isSaved(id){return saved.some(function(x){return x.id===id})}
+(Q.saved||[]).forEach(function(x){if(!isSaved(x.id)&&removed.indexOf(x.id)<0)saved.push(x)});saveS();
+var onLive=/github\.io$/.test(location.hostname);
+function articleUrl(b){var path=location.pathname;
+ if(onLive){var root=path.indexOf('/editions/')>-1?path.slice(0,path.indexOf('/editions/')+1):path.replace(/[^\/]*$/,'');path=root+'editions/edition-'+Q.edition+'.html';}
+ return location.origin+path+'#'+b.getAttribute('data-page');}
+function paintStars(){[].forEach.call(document.querySelectorAll('.star'),function(b){var on=isSaved(b.getAttribute('data-id'));
+ b.setAttribute('aria-pressed',on?'true':'false');b.firstChild.textContent=on?'\u2605':'\u2606';b.lastChild.textContent=on?' Saved':' Save';});
+ var ul=document.getElementById('savedlist');ul.innerHTML='';
+ if(!saved.length){var li=document.createElement('li');li.className='empty';li.textContent='Star an article to save it here.';ul.appendChild(li);document.getElementById('savedtools').hidden=true;return;}
+ saved.slice().sort(function(a,b){return a.saved<b.saved?1:-1}).forEach(function(x){var li=document.createElement('li'),a=document.createElement('a');a.href=x.url;a.textContent=x.headline;
+  var m=document.createElement('span');m.className='meta';m.textContent=' '+x.kicker+', Edition '+x.edition;
+  var rm=document.createElement('button');rm.type='button';rm.className='unstar';rm.textContent='Remove';rm.setAttribute('aria-label','Remove saved article: '+x.headline);
+  rm.onclick=function(){saved=saved.filter(function(y){return y.id!==x.id});if(removed.indexOf(x.id)<0)removed.push(x.id);saveS();paintStars();};
+  li.appendChild(a);li.appendChild(m);li.appendChild(rm);ul.appendChild(li);});
+ document.getElementById('savedtools').hidden=false;}
+[].forEach.call(document.querySelectorAll('.star'),function(b){b.onclick=function(){var id=b.getAttribute('data-id');
+ if(isSaved(id)){saved=saved.filter(function(x){return x.id!==id});removed.push(id);}
+ else{removed=removed.filter(function(r){return r!==id});saved.push({id:id,headline:b.getAttribute('data-headline'),kicker:b.getAttribute('data-kicker'),added:b.getAttribute('data-added'),edition:Q.edition,url:articleUrl(b),saved:new Date().toISOString().slice(0,10)});}
+ saveS();paintStars();};});
+document.getElementById('copysaved').onclick=function(){var t='Ernie saved articles:\n'+saved.map(function(x){return '- '+x.headline+' ('+x.kicker+', Edition '+x.edition+', id '+x.id+') '+x.url}).join('\n'),msg=document.getElementById('savedmsg');
+ var done=function(ok){msg.textContent=ok?'Copied. Paste it into /ernie to keep it.':'Copy failed. Try again.'};
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){done(true)},function(){done(fallback(t))});else done(fallback(t));};
+paintStars();
+var ul=document.getElementById('backissues');
+if(/github.io$/.test(location.hostname)){var url=location.pathname.indexOf('/editions/')>-1?'index.json':'editions/index.json',base=location.pathname.indexOf('/editions/')>-1?'':'editions/';
+ var fail=function(){ul.innerHTML='<li class="empty">Could not load back issues.</li>'};
+ fetch(url,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(list){if(!list.length){ul.innerHTML='<li class="empty">This is the first edition.</li>';return;}ul.innerHTML='';
+  list.forEach(function(it){var li=document.createElement('li'),a=document.createElement('a');a.href=base+it.file;a.textContent=it.label+': '+it.headline;
+   if(it.edition===Q.edition)a.setAttribute('aria-current','page');li.appendChild(a);ul.appendChild(li);});}).catch(fail);}
+})();
+</script>
+</body>
+</html>
