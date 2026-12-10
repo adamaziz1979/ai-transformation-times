@@ -7,12 +7,12 @@
 <title>The AI Transformation Times, Thursday 10 December 2026</title>
 <meta name="description" content="Sequencing is the silent architect of your AI transformation">
 <style>
-:root{--desk:#d9cfba;--edge:#cfc4ad;--paper:#f6f1e6;--paper-2:#efe8d8;--ink:#1b1b1b;--ink-2:#4a4640;--rule:#b9b1a1;--accent:#7a1f1f;--right:#24613a;--right-bg:#e3efe2;--wrong:#8f2a1f;--wrong-bg:#f6e1dc;--focus:#1d4ed8;color-scheme:light}
-html[data-theme="dark"]{--desk:#090806;--edge:#34302a;--paper:#17150f;--paper-2:#221f17;--ink:#ece6d8;--ink-2:#b9b1a1;--rule:#4a4538;--accent:#e08a7a;--right:#8fd19e;--right-bg:#1d2e22;--wrong:#f0a597;--wrong-bg:#3a1f1b;--focus:#93b4ff;color-scheme:dark}
-@media (prefers-color-scheme:dark){html:not([data-theme="light"]){--desk:#090806;--edge:#34302a;--paper:#17150f;--paper-2:#221f17;--ink:#ece6d8;--ink-2:#b9b1a1;--rule:#4a4538;--accent:#e08a7a;--right:#8fd19e;--right-bg:#1d2e22;--wrong:#f0a597;--wrong-bg:#3a1f1b;--focus:#93b4ff;color-scheme:dark}}
+:root{--paper:#f6f1e6;--paper-2:#efe8d8;--ink:#1b1b1b;--ink-2:#4a4640;--rule:#b9b1a1;--accent:#7a1f1f;--right:#24613a;--right-bg:#e3efe2;--wrong:#8f2a1f;--wrong-bg:#f6e1dc;--focus:#1d4ed8;color-scheme:light}
+html[data-theme="dark"]{--paper:#17150f;--paper-2:#221f17;--ink:#ece6d8;--ink-2:#b9b1a1;--rule:#4a4538;--accent:#e08a7a;--right:#8fd19e;--right-bg:#1d2e22;--wrong:#f0a597;--wrong-bg:#3a1f1b;--focus:#93b4ff;color-scheme:dark}
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]){--paper:#17150f;--paper-2:#221f17;--ink:#ece6d8;--ink-2:#b9b1a1;--rule:#4a4538;--accent:#e08a7a;--right:#8fd19e;--right-bg:#1d2e22;--wrong:#f0a597;--wrong-bg:#3a1f1b;--focus:#93b4ff;color-scheme:dark}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--desk);color:var(--ink);font-family:Georgia,"Times New Roman",serif;font-size:18px;line-height:1.6;-webkit-text-size-adjust:100%}
-.sheet{position:relative;isolation:isolate;background:var(--paper);width:calc(100% - 40px);max-width:1080px;margin:24px auto 48px;box-shadow:0 2px 6px rgba(0,0,0,.12),0 24px 48px -12px rgba(0,0,0,.35);padding:28px max(32px,env(safe-area-inset-right)) max(40px,env(safe-area-inset-bottom)) max(32px,env(safe-area-inset-left))}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Times New Roman",serif;font-size:18px;line-height:1.6;-webkit-text-size-adjust:100%}
+.sheet{position:relative;isolation:isolate;background:var(--paper);max-width:1080px;margin:0 auto;padding:28px max(32px,env(safe-area-inset-right)) max(40px,env(safe-area-inset-bottom)) max(32px,env(safe-area-inset-left))}
 a{color:var(--accent)}
 :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--paper);padding:8px;z-index:9}
@@ -110,8 +110,10 @@ main{position:relative;overflow-x:clip;touch-action:pan-y}
 main.turning{user-select:none;-webkit-user-select:none}
 .curl{position:fixed;left:0;top:0;right:0;bottom:0;z-index:4;pointer-events:none;overflow:hidden}
 .cview,.flap{position:absolute;left:0;top:0;width:100%;height:100%;overflow:hidden;background:var(--paper)}
-.cview{background:var(--desk)}
-.sheet::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(to right,rgba(0,0,0,.08),rgba(0,0,0,0) 30px,rgba(0,0,0,0) calc(100% - 20px),rgba(0,0,0,.05)),linear-gradient(to bottom,rgba(255,255,255,.05),rgba(0,0,0,0) 40%,rgba(0,0,0,.04))}
+html,body{overflow-x:clip}
+.sheet::before{content:"";position:absolute;top:0;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);z-index:-1;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)' opacity='.34'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .35' numOctaves='2' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)' opacity='.16'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='700' height='700'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.006' numOctaves='3' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)' opacity='.28'/%3E%3C/svg%3E");background-size:220px 220px,320px 320px,700px 700px;mix-blend-mode:multiply}
+html[data-theme="dark"] .sheet::before{mix-blend-mode:screen;opacity:.75}
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]) .sheet::before{mix-blend-mode:screen;opacity:.75}}
 .flap{transform-origin:0 0}
 .flapw{position:absolute;inset:0;filter:drop-shadow(0 3px 14px rgba(0,0,0,.30))}
 .snap{position:absolute;margin:0!important;max-width:none!important;box-sizing:border-box}
@@ -129,7 +131,7 @@ footer{font-size:13px;color:var(--ink-2);text-align:center;margin-top:24px}
 @media (max-width:767px){
  .side{width:36px;height:64px;font-size:32px}
  .side-prev{left:0;border-left:0}.side-next{right:0;border-right:0}
- .sheet{width:calc(100% - 16px);margin:10px auto 28px;padding:18px max(44px,env(safe-area-inset-right)) max(32px,env(safe-area-inset-bottom)) max(44px,env(safe-area-inset-left))}body{font-size:17px}
+ .sheet{padding:18px max(44px,env(safe-area-inset-right)) max(32px,env(safe-area-inset-bottom)) max(44px,env(safe-area-inset-left))}body{font-size:17px}
  .front,.grid2{grid-template-columns:minmax(0,1fr);gap:32px}
  .cols{column-count:1}
  aside.brief{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:20px}
@@ -143,8 +145,6 @@ footer{font-size:13px;color:var(--ink-2);text-align:center;margin-top:24px}
  .tools,.pager,.qnav,.quizlink button,#quizlive,.skip{display:none!important}
  .page{display:block!important;break-before:page;padding-top:12pt}
  .sheet.inside .masthead{display:block!important}
- body{background:#fff}
- .sheet{box-shadow:none!important;width:auto;margin:0;max-width:none}
  .sheet::before{display:none}
  .page:first-of-type{break-before:auto}
  .printkey{display:block}
@@ -240,7 +240,7 @@ var motion=!matchMedia('(prefers-reduced-motion: reduce)').matches,flip=null,raf
 var prevB=document.getElementById('prev'),nextB=document.getElementById('next');
 function label(i){return 'Go to page '+(i+1)+': '+pages[i].getAttribute('data-label');}
 function setPage(i,push,focus){cur=i;
- pages.forEach(function(p,j){p.classList.toggle('on',j===cur)});sheet.classList.toggle('inside',cur>0);sheet.style.boxShadow=stackFor(cur);
+ pages.forEach(function(p,j){p.classList.toggle('on',j===cur)});sheet.classList.toggle('inside',cur>0);
  document.getElementById('count').textContent='Page '+(cur+1)+' of '+pages.length;
  document.getElementById('pagelabel').textContent=pages[cur].getAttribute('data-label');
  prevB.style.visibility=cur===0?'hidden':'visible';nextB.style.visibility=cur===pages.length-1?'hidden':'visible';
@@ -251,11 +251,7 @@ function setPage(i,push,focus){cur=i;
 function mainTop(){return main.getBoundingClientRect().top+window.scrollY;}
 function mk(cls,parent){var d=document.createElement('div');d.className=cls;parent.appendChild(d);return d;}
 var sheet=document.querySelector('.sheet');
-function stackFor(i){var small=window.innerWidth<768,max=small?3:6,r=Math.min(max,pages.length-1-i),l=Math.min(max,i),dx=small?1.5:2,out=[];
- for(var k=1;k<=Math.max(r,l);k++){var col=k%2?'var(--paper-2)':'var(--edge)',y=(k*1.2).toFixed(1)+'px';
-  if(k<=r)out.push((k*dx)+'px '+y+' 0 0 '+col);if(k<=l)out.push((-k*dx)+'px '+y+' 0 0 '+col);}
- out.push('0 2px 6px rgba(0,0,0,.12)','0 24px 48px -12px rgba(0,0,0,.35)');return out.join(',');}
-function snapOf(i,top){var r=sheet.getBoundingClientRect(),c=sheet.cloneNode(true);c.style.boxShadow=stackFor(i);
+function snapOf(i,top){var r=sheet.getBoundingClientRect(),c=sheet.cloneNode(true);
  [].forEach.call(c.querySelectorAll('.side,script'),function(x){x.parentNode.removeChild(x)});
  [].forEach.call(c.querySelectorAll('[id]'),function(x){x.removeAttribute('id')});
  [].forEach.call(c.querySelectorAll('.page'),function(p,j){p.classList.toggle('on',j===i)});
