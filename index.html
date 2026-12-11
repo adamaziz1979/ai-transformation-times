@@ -127,6 +127,8 @@ html[data-theme="dark"] .sheet::before{mix-blend-mode:screen;opacity:.65}
 @media (hover:hover){.side:hover .tip{opacity:1}}
 @media (min-width:768px) and (max-width:1259px){.sheet{padding-left:84px;padding-right:84px}}
 .pager .count{color:var(--ink-2)}
+.tl{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.pager{gap:18px}
 footer{font-size:13px;color:var(--ink-2);text-align:center;margin-top:24px}
 @media (max-width:767px){
  .side{width:36px;height:64px;font-size:32px}
@@ -163,7 +165,7 @@ footer{font-size:13px;color:var(--ink-2);text-align:center;margin-top:24px}
  <div class="progress" role="img" aria-label="16% of the certificate (estimated)"><span style="width:16%"></span></div>
 </header>
 <div class="tools">
- <span id="pagelabel" aria-live="polite"></span>
+ <span class="tl"><button type="button" class="home" data-home>&lsaquo; Back to Page 1</button><span id="pagelabel" aria-live="polite"></span></span>
  <button type="button" id="theme" aria-label="Switch to dark theme">Dark</button>
 </div>
 <main id="main">
@@ -234,6 +236,7 @@ footer{font-size:13px;color:var(--ink-2);text-align:center;margin-top:24px}
 <nav class="pager" aria-label="Pages">
  <button type="button" id="prev" class="side side-prev" aria-label="Previous page"><span aria-hidden="true">&lsaquo;</span><span class="tip" aria-hidden="true"></span></button>
  <span class="count" id="count" aria-live="polite"></span>
+ <button type="button" class="home" data-home>&lsaquo; Back to Page 1</button>
  <button type="button" id="next" class="side side-next" aria-label="Next page"><span aria-hidden="true">&rsaquo;</span><span class="tip" aria-hidden="true"></span></button>
 </nav>
 <footer>Built by Ernie from Adam Aziz's course notes, with feature articles drawn from the cited sources. Course content summarised for study, not official Microsoft or Coursera material.</footer>
@@ -255,6 +258,7 @@ function setPage(i,push,focus){cur=i;
  pages.forEach(function(p,j){p.classList.toggle('on',j===cur)});sheet.classList.toggle('inside',cur>0);
  document.getElementById('count').textContent='Page '+(cur+1)+' of '+pages.length;
  document.getElementById('pagelabel').textContent=pages[cur].getAttribute('data-label');
+ [].forEach.call(document.querySelectorAll('[data-home]'),function(h){h.hidden=cur===0});
  prevB.style.visibility=cur===0?'hidden':'visible';nextB.style.visibility=cur===pages.length-1?'hidden':'visible';
  if(cur>0){prevB.setAttribute('aria-label',label(cur-1));prevB.querySelector('.tip').textContent=label(cur-1);}
  if(cur<pages.length-1){nextB.setAttribute('aria-label',label(cur+1));nextB.querySelector('.tip').textContent=label(cur+1);}
@@ -321,6 +325,7 @@ function show(i,push,focus){var to=Math.max(0,Math.min(pages.length-1,i));
 function byId(id){for(var i=0;i<pages.length;i++)if(pages[i].id===id)return i;return 0;}
 prevB.onclick=function(){show(cur-1,true,true)};
 nextB.onclick=function(){show(cur+1,true,true)};
+[].forEach.call(document.querySelectorAll('[data-home]'),function(h){h.onclick=function(){show(0,true,true);window.scrollTo(0,0)}});
 [].forEach.call(document.querySelectorAll('[data-goto]'),function(b){b.onclick=function(){var t=b.getAttribute('data-art');show(byId(b.getAttribute('data-goto')),true,!t);
  if(t){var go=function(){var a=document.getElementById(t);if(a){var h=a.querySelector('h3');h.setAttribute('tabindex','-1');a.scrollIntoView();h.focus({preventScroll:true});}};if(flip){var w=setInterval(function(){if(!flip){clearInterval(w);go();}},50);}else go();}}});
 window.addEventListener('hashchange',function(){var i=byId(location.hash.slice(1));if(i!==cur)show(i,false,true)});
